@@ -85,7 +85,7 @@
 ## Related Links
 
 - [GitHub Project Board](https://github.com/users/amitabhg/projects/1)
-- [Sprint Excel Plan](https://docs.google.com/spreadsheets/d/1Hz1Vgrz7WUBkN30IvBjFlHqnCp0lzEnt5dOwKZUvuL0)
+- [Sprint Excel Plan](https://docs.google.com/spreadsheets/d/1HQDA9kMPzA6pTeacxC0_VIzlNrwsUEtT/edit?gid=465533502#gid=465533502)
 - [Live Application](https://itzdilip.github.io/G-A-I-N/)
 - [Repository Issues](https://github.com/itzdilip/G-A-I-N/issues)
 - [Branch: sprint1-docs](https://github.com/itzdilip/G-A-I-N/tree/sprint1-docs)
