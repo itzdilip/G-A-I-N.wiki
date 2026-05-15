@@ -1,4 +1,4 @@
-# G-A-I-N – Sprint 1 Agile Project Wiki
+# G-A-I-N – Sprint 1 Agile Project Management
 
 > **Gain Advantage through Intelligent Nutrition** | AI-powered Food Calorie Detector
 
