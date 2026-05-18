@@ -8,7 +8,7 @@
 
 ## User Story
 
-> *As a **Project Manager**, I want to define clear acceptance criteria so all stakeholders agree on the definition of done.*
+> *As a **Scrum Master**, I want to define clear acceptance criteria so all stakeholders agree on the definition of done.*
 
 ---
 
@@ -20,7 +20,7 @@
 | **GitHub Issue** | [amitabhrepo #2](https://github.com/amitabhg/amitabhrepo/issues/2) |
 | **Epic** | [[EPIC-01 Sprint Management]] |
 | **Feature** | Sprint Initiation |
-| **Assigned Role** | Project Manager |
+| **Assigned Role** | Scrum Master |
 | **Story Points** | 3 SP |
 | **Priority** | High |
 | **Sprint Week** | Week 1 |
@@ -42,7 +42,7 @@
 ## Acceptance Criteria
 
 - [x] All 15 user stories have written acceptance criteria
-- [x] DoD checklist approved by PM and team
+- [x] DoD checklist approved by SM and team
 - [x] Team capacity confirmed and SP budgeted
 - [x] Sprint goal signed off
 
