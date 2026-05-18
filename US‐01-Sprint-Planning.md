@@ -8,7 +8,7 @@
 
 ## User Story
 
-> *As a **Project Manager**, I want to conduct sprint planning so the team has clear goals and tasks for 2 weeks.*
+> *As a **Scrum Master**, I want to conduct sprint planning so the team has clear goals and tasks for 2 weeks.*
 
 ---
 
@@ -20,7 +20,7 @@
 | **GitHub Issue** | [amitabhrepo #1](https://github.com/amitabhg/amitabhrepo/issues/1) |
 | **Epic** | [[EPIC-01 Sprint Management]] |
 | **Feature** | Sprint Initiation |
-| **Assigned Role** | Project Manager |
+| **Assigned Role** | Scrum Master |
 | **Story Points** | 3 SP |
 | **Priority** | High |
 | **Sprint Week** | Week 1 |
