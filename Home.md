@@ -35,8 +35,8 @@
 
 | Issue ID | User Story | Role | SP | Priority | Week | Status | Wiki |
 |---|---|---|---|---|---|---|---|
-| GAIN-001 | Sprint Planning & Kickoff Meeting | PM | 3 | High | W1 D1 | 🟡 In Progress | [[US-01 Sprint Planning]] |
-| GAIN-002 | Define Sprint Goals & Acceptance Criteria | PM | 3 | High | W1 D1-2 | 🟡 In Progress | [[US-02 Sprint Goals]] |
+| GAIN-001 | Sprint Planning & Kickoff Meeting | SM | 3 | High | W1 D1 | 🟡 In Progress | [[US-01 Sprint Planning]] |
+| GAIN-002 | Define Sprint Goals & Acceptance Criteria | SM | 3 | High | W1 D1-2 | 🟡 In Progress | [[US-02 Sprint Goals]] |
 | GAIN-003 | Setup GAIN Development Environment | Dev | 5 | High | W1 D1-2 | 🟡 In Progress | [[US-03 Dev Environment Setup]] |
 | GAIN-004 | Integrate Teachable Machine AI Model | Dev | 8 | High | W1 D2-4 | 🔵 Ready | [[US-04 AI Model Integration]] |
 | GAIN-005 | Calorie & Nutritional Data Engine | Dev | 8 | High | W1 D3-5 | 🔵 Ready | [[US-05 Calorie Nutrition Engine]] |
@@ -49,7 +49,7 @@
 | GAIN-012 | Deploy GAIN to GitHub Pages Staging | Integrator | 5 | High | W2 D8-9 | ⚪ Backlog | [[US-12 Deploy to Staging]] |
 | GAIN-013 | Execute Functional Testing – Sprint 1 | Tester | 5 | High | W2 D8-9 | ⚪ Backlog | [[US-13 Functional Testing]] |
 | GAIN-014 | Bug Reporting & Regression Testing | Tester | 5 | High | W2 D9-10 | ⚪ Backlog | [[US-14 Bug Reporting and Regression]] |
-| GAIN-015 | Sprint Review & Retrospective | PM | 2 | High | W2 D10 | ⚪ Backlog | [[US-15 Sprint Review]] |
+| GAIN-015 | Sprint Review & Retrospective | SM | 2 | High | W2 D10 | ⚪ Backlog | [[US-15 Sprint Review]] |
 
 ---
 
@@ -74,7 +74,7 @@
 
 | Role | Story Points | % Sprint |
 |---|---|---|
-| Project Manager | 8 SP | 13% |
+| Scrum Master | 8 SP | 13% |
 | Developer | 36 SP | 58% |
 | Tester | 15 SP | 24% |
 | Integrator | 10 SP | 16% |
