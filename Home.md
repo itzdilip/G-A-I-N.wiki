@@ -15,7 +15,6 @@
 | **Duration** | 01-May-2026 to 14-May-2026 (10 Working Days) |
 | **Team** | Product Owner-Rajesh Puvvada-PGDMT25002 · Developer-Dilip SM - PGDMT25020 · Tester- Ravinish Singh - PGDMT25017 · Integrator - Amitabh - PGDMT25001 |
 | **Total Story Points** | 62 SP |
-| **Project Board** | [GAIN – Sprint 1 Agile Board](https://github.com/users/amitabhg/projects/1) |
 
 ---
 
